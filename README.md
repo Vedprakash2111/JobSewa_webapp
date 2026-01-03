@@ -54,9 +54,9 @@ This repository aims to bridge the gap between local skilled workers and employe
 
 4. **Set Environment Variables:**
    Create a `.env` file with:
-   ```
+   ```env
    DB_URI=your_mongodb_url
-   JWT_SECREAT=your_custom_jwt_secret
+   JWT_SECRET=your_custom_jwt_secret
    NEXT_PUBLIC_API_BASE_URL=http://localhost:3000
    ```
 
@@ -64,6 +64,11 @@ This repository aims to bridge the gap between local skilled workers and employe
    ```bash
    npm run dev
    ```
+
+## Security
+- Do NOT commit real credentials or secrets (like DB_URI or JWT_SECRET) into the repo.
+- Add `.env` to `.gitignore` and keep environment-specific values local or in CI/CD secrets.
+- Consider adding an `.env.example` (without real values) to document required variables for contributors.
 
 ## Contribute
 
